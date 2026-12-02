@@ -1,0 +1,106 @@
+---
+---
+{% assign kind = 'journal' %}
+{% if entry.abbr == 'arXiv' %}
+  {% assign kind = 'preprint' %}
+{% elsif entry.type == 'inproceedings' or entry.type == 'incollection' or entry.journal == 'IFAC-PapersOnLine' %}
+  {% assign kind = 'conference' %}
+{% endif %}
+{% assign venue = entry.booktitle | default: entry.journal | default: entry.school %}
+{% capture arxiv_url %}{% if entry.arxiv %}https://arxiv.org/abs/{{ entry.arxiv }}{% endif %}{% endcapture %}
+{% assign paper_url = entry.html | default: arxiv_url %}
+{% if entry.doi %}{% assign paper_url = entry.doi | prepend: 'https://doi.org/' %}{% endif %}
+{% assign visual = site.data.home_papers[entry.key] %}
+<article
+  id="{{ entry.key }}"
+  class="paper-record"
+  data-publication-type="{{ kind }}"
+  data-search="{{ entry.year }} {{ entry.abbr }} {{ entry.key }} {{ entry.title | escape }} {{ venue | escape }} {{ entry.abstract | escape }} {% for author in entry.author_array %}{{ author.first | escape }} {{ author.last | escape }} {% endfor %}"
+>
+  <div class="paper-description">
+    <h3>
+      {% if paper_url != blank -%}
+        <a href="{{ paper_url }}">{{ entry.title }}</a>
+      {%- else -%}
+        {{- entry.title -}}
+      {%- endif %}
+    </h3>
+    {% assign limit = site.max_author_limit | default: entry.author_array.size %}
+    {% capture authors %}
+      {%- for author in entry.author_array limit: limit -%}
+        {%- unless forloop.first -%}, {% endunless -%}
+        {%- if site.scholar.last_name contains author.last and site.scholar.first_name contains author.first -%}
+          <strong>{{ author.first }} {{ author.last }}</strong>
+        {%- else -%}{{ author.first }} {{ author.last }}{%- endif -%}
+      {%- endfor -%}
+    {% endcapture %}
+    {% if entry.author_array.size > limit %}
+      <details class="paper-authors">
+        <summary>
+          {{ authors | strip }}
+          <span class="paper-more">+{{ entry.author_array.size | minus: limit }} more</span>
+        </summary>
+        <p>
+          {%- for author in entry.author_array offset: limit -%}
+            {%- unless forloop.first -%}, {% endunless -%}
+            {%- if site.scholar.last_name contains author.last and site.scholar.first_name contains author.first -%}
+              <strong>
+                {{- author.first }}
+                {{ author.last -}}
+              </strong>
+            {%- else -%}
+              {{ author.first }}
+              {{ author.last }}
+            {%- endif -%}
+          {%- endfor -%}
+        </p>
+      </details>
+    {% else %}
+      <p class="paper-authors">{{ authors | strip }}</p>
+    {% endif %}
+    <p class="paper-venue">
+      {% if kind == 'preprint' %}arXiv preprint{% else %}{{ venue }}{% endif -%}
+      {%- if entry.additional_info %} · {{ entry.additional_info }}{% endif -%}
+      {%- if entry.note %} · {{ entry.note }}{% endif %}
+    </p>
+  </div>
+  {% if visual.image and site.enable_publication_thumbnails %}
+    <div class="paper-thumb">
+      <picture>
+        {% if site.imagemagick.enabled %}
+          <source type="image/webp" srcset="{{ visual.image | split: '.' | first | append: '-480.webp' | relative_url }}">
+        {% endif %}
+        <img src="{{ visual.image | relative_url }}" alt="{{ visual.alt | escape }}" loading="lazy" width="144" height="96">
+      </picture>
+    </div>
+  {% endif %}
+  <div class="paper-actions">
+    {% if paper_url != blank -%}
+      <a href="{{ paper_url }}">Paper <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    {%- endif %}
+    {% if entry.arxiv and paper_url != arxiv_url -%}
+      <a href="{{ arxiv_url }}">arXiv</a>
+    {%- endif %}
+    {% if entry.website -%}
+      <a href="{{ entry.website }}">Project page</a>
+    {%- endif %}
+    {% if entry.dataset -%}
+      <a href="{{ entry.dataset }}">Dataset</a>
+    {%- endif %}
+    {% if entry.code -%}
+      <a href="{{ entry.code }}">Code</a>
+    {%- endif %}
+    {% if entry.abstract %}
+      <details name="resources-{{ entry.key }}">
+        <summary>Abstract</summary>
+        <p>{{ entry.abstract }}</p>
+      </details>
+    {% endif %}
+    {% if entry.bibtex_show %}
+      <details name="resources-{{ entry.key }}">
+        <summary>BibTeX</summary>
+        <pre><code>{{ entry.bibtex | hideCustomBibtex | strip | escape }}</code></pre>
+      </details>
+    {% endif %}
+  </div>
+</article>

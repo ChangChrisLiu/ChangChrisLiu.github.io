@@ -1,16 +1,18 @@
 {% if site.bib_search %}
-  <div class="publication-search">
-    <script src="{{ '/assets/js/bibsearch.js' | relative_url | bust_file_cache }}" type="module"></script>
-    <label for="bibsearch" class="sr-only">Filter publications by title, author, or venue</label>
-    <input
-      type="search"
-      id="bibsearch"
-      spellcheck="false"
-      autocomplete="off"
-      class="search bibsearch-form-input"
-      placeholder="Search by title, author, or venue"
-      aria-describedby="bibsearch-status"
-    >
-    <p id="bibsearch-status" class="publication-search-status" role="status" aria-live="polite"></p>
+  <div class="archive-controls" hidden>
+    <div class="archive-types" role="group" aria-label="Filter by publication type">
+      <button type="button" data-kind="all" aria-pressed="true">All papers <span class="archive-count"></span></button>
+      <button type="button" data-kind="journal" aria-pressed="false">Journals</button>
+      <button type="button" data-kind="conference" aria-pressed="false">Conferences</button>
+      <button type="button" data-kind="preprint" aria-pressed="false">Preprints</button>
+    </div>
+    <label class="archive-search" for="bibsearch">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <span class="sr-only">Search publications by title, author, year, or venue</span>
+      <input type="search" id="bibsearch" placeholder="Search papers" autocomplete="off" spellcheck="false">
+    </label>
   </div>
+  <p id="bibsearch-status" class="sr-only" role="status"></p>
+  <p class="archive-empty" hidden>No matching papers. Try another search or publication type.</p>
+  <script src="{{ '/assets/js/bibsearch.js' | relative_url | bust_file_cache }}" type="module"></script>
 {% endif %}

@@ -1,6 +1,6 @@
 # Website content maintenance
 
-Updated December 1, 2026. This file is excluded from the public Jekyll build.
+Updated December 2, 2026. This file is excluded from the public Jekyll build.
 
 ## Sources
 
@@ -33,7 +33,7 @@ Updated December 1, 2026. This file is excluded from the public Jekyll build.
 
 - Homepage biography: `_pages/about.md`; page structure: `_layouts/about.liquid`.
 - Homepage papers: set `homepage={true}` in `_bibliography/papers.bib`; `_layouts/bib_home.liquid` renders titles, authors, venues, and links directly from that bibliography. `_data/home_papers.yml` supplies only figures, alt text, and short summaries. Research and Projects use `_data/research.yml`.
-- Publications: `_bibliography/papers.bib`; online CV: `_data/cv.yml`.
+- The Publications page renders the full bibliography with `_layouts/bib_archive.liquid`. Its EoL3D viewer uses the point cloud, part masks, and four-camera samples from the [EoL3D project](https://eol3d.github.io/), stored in `assets/img/research/eol3d/`. The online CV uses `_data/cv.yml`.
 - Shared styling: `_sass/_personal.scss`. Homepage styling: `_sass/_home.scss`, using the existing Roboto typeface and teal palette, a 32px name, compact spacing, and aligned figure-and-text publication rows.
 - Add dated news in `_news/`. No citation metrics are hard-coded.
 - Template examples and local private documents are excluded in `_config.yml`, not deleted.
