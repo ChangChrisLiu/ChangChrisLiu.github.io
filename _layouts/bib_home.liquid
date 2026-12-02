@@ -52,6 +52,9 @@
       {% if entry.website %}
         <li><a href="{{ entry.website }}">Project page</a></li>
       {% endif %}
+      {% if entry.dataset %}
+        <li><a href="{{ entry.dataset }}">Dataset</a></li>
+      {% endif %}
       {% if entry.code %}
         <li><a href="{{ entry.code }}">Code</a></li>
       {% endif %}

@@ -1,3 +1,21 @@
+- id: eol3d
+  name: EoL3D
+  title: Tracking components through desktop disassembly
+  venue: Preprint · 2026
+  image: /assets/img/research/eol3d-overview.png
+  image_alt: Desktop disassembly records showing camera views, annotated parts, 3D reconstructions, and robot demonstrations
+  description: >-
+    We photographed 66 desktops from four views after each disassembly step and tracked the same components as they became visible or accessible. The benchmarks use these records to test perception and planning, and a separate set of 1,808 robot demonstrations supports evaluation of component removal.
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2611.41449
+    - label: Project page
+      url: https://eol3d.github.io/
+    - label: Dataset
+      url: https://huggingface.co/datasets/ChangChrisLiu/EoL3D-Desktop-Disassembly
+    - label: Code
+      url: https://github.com/EoL3D/EoL3D
+
 - id: pacer
   name: PACER
   title: Learning from robot experience and human corrections

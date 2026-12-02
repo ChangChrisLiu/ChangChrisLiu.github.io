@@ -1,3 +1,8 @@
+liu2026eol3d:
+  image: /assets/img/research/eol3d-overview.png
+  alt: Four camera views of desktop disassembly alongside component masks, 3D reconstructions, and robot demonstrations
+  summary: EoL3D tracks individual components through 2,748 disassembly steps across 66 desktops, recording what each step reveals and which parts can be removed next.
+
 liu2026pacer:
   image: /assets/img/research/pacer-overview.png
   alt: PACER overview showing robot rollout traces, human corrections, and process-aware policy learning
