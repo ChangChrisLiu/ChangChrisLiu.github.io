@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "Learning from experience, coordinating manipulation skills, and building complete robot systems.",
+          description: "Agentic robotics, VLA post-training, world-action models, real2sim2real transfer, and reliable manipulation systems.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -25,14 +25,14 @@ ninja.data = [{
           },
         },{id: "nav-experience",
           title: "Experience",
-          description: "A path through mechanical engineering, industrial automation, and robot learning.",
+          description: "A path through mechanical engineering, field application engineering, and agentic robot learning.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/experience/";
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "My academic CV with full publication list, research experience, and technical skills.",
+          description: "Academic CV with full publication list, research experience, awards, and technical skills.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
