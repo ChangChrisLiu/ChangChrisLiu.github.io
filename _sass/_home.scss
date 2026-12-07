@@ -46,18 +46,31 @@
   .personal-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 18px;
-    margin: 6px 0;
+    gap: 2px 16px;
+    margin: 10px 0 12px;
   }
   .personal-links a,
   .home-paper-links a {
     display: inline-flex;
     align-items: center;
+    gap: 6px;
     min-height: 30px;
+  }
+  .personal-links a {
+    font-weight: 500;
+  }
+  .personal-links a i {
+    font-size: 0.9em;
+    opacity: 0.85;
   }
   .personal-bio .personal-availability {
     font-size: 14px;
-    margin: 4px 0 0;
+    line-height: 1.55;
+    margin: 6px 0 0;
+    padding: 11px 14px;
+    background: var(--personal-surface);
+    border-left: 3px solid var(--global-theme-color);
+    border-radius: 0 4px 4px 0;
   }
   .home-work {
     margin-top: 28px;

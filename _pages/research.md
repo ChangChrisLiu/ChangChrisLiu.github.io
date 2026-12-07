@@ -2,15 +2,15 @@
 layout: page
 title: Research
 permalink: /research/
-description: Learning from experience, coordinating manipulation skills, and building complete robot systems.
+description: Agentic robotics, VLA post-training, world-action models, real2sim2real transfer, and reliable manipulation systems.
 nav: true
 nav_order: 1
 ---
 
 <div class="research-overview" markdown="1">
-My research asks how robots can adapt to physical variation, recover from failed attempts, and perform useful manipulation with limited task data. I use **robotic disassembly** as a testbed: products differ, actions have prerequisites, and success often depends on precise contact with small components.
+My research asks how robots can adapt to physical variation, recover from failures, and execute contact-rich manipulation reliably on physical hardware. Demonstrated in **robotic disassembly**, these tasks involve diverse product geometries, sequential prerequisites, and millimeter-level precision.
 
-This connects three parts of my work: learning better policies from experience, combining learned behavior with explicit skills, and building the data and hardware systems needed to evaluate them.
+This work spans **agentic robotics**, VLA post-training from human corrections, **world-action models**, self-improving frontier-model control, **real2sim2real** transfer, and the real-robot data and hardware infrastructure needed to evaluate policies rigorously.
 
 </div>
 
@@ -20,14 +20,14 @@ This connects three parts of my work: learning better policies from experience, 
 
 ## Tools for robot learning
 
-I built and open-sourced a [teleoperation and data collection platform](https://github.com/ChangChrisLiu/DataCollection) based on GELLO. It connects UR5e control over ZMQ, dual-camera capture, phase-labeled recording, and dataset export for OpenVLA, OpenVLA-OFT, and openpi workflows. I also develop annotation tools and a separate dual-joystick teleoperation system.
+I built and open-sourced a [teleoperation and data collection platform](https://github.com/ChangChrisLiu/DataCollection) based on GELLO. It connects UR5e control over ZMQ, dual-camera capture, phase-labeled recording, and dataset export for OpenVLA, OpenVLA-OFT, and openpi workflows. I also developed dataset annotation software and a separate dual-joystick teleoperation system.
 
-These tools support the full experimental workflow: collect demonstrations, train policies, run them on the robot, record failures, and collect corrections.
+These tools support the full experimental workflow: collect demonstrations, train policies, deploy them on the robot, record failures, and gather human corrections.
 
 Public dataset releases are available on my [Hugging Face profile](https://huggingface.co/{{ site.data.socials.huggingface_username }}).
 
-## Beyond individual policies
+## Ongoing directions & collaborations
 
-I also collaborate on [vision and torque fusion for contact-aware manipulation](https://arxiv.org/abs/2604.01414), [generative motion planning](https://arxiv.org/abs/2608.24026), and [component segmentation for e-waste disassembly](https://arxiv.org/abs/2603.27441). Our [analysis of large language models in remanufacturing](https://arxiv.org/abs/2608.04854) examines how these capabilities can fit into a broader automation workflow.
+In recent manuscripts under review, I led [**STARS***]({{ '/publications/#liu2026stars' | relative_url }}) (staged agentic disassembly using RGB-only frontier-model control, audited online/offline recursive self-improvement, and single-demonstration code skills — reaching start poses in 100% of source-board and 63.5% of unseen-board trials with 80% less time and 72% fewer tokens than direct control) and collaborated on [**DreamPipe**]({{ '/publications/#zhang2026dreampipe' | relative_url }}) for scaling agentic **real2sim2real** learning in confined-space manipulation.
 
-My ongoing interests include multimodal sensing, learning from human feedback, and evaluation across different physical products. See the [publication list]({{ '/publications/' | relative_url }}) for published work and preprints.
+I also collaborate on [vision-torque fusion for contact-aware manipulation](https://arxiv.org/abs/2604.01414) (IROS 2026), [generative motion planning](https://arxiv.org/abs/2608.24026), [component segmentation for e-waste disassembly](https://arxiv.org/abs/2603.27441), and [large language models in remanufacturing](https://arxiv.org/abs/2608.04854). See the [publication list]({{ '/publications/' | relative_url }}) for all published papers and manuscripts under review.

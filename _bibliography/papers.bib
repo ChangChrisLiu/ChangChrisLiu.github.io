@@ -19,7 +19,8 @@
   title={STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model},
   author={Liu, Chang and Tian, Sibo and Lei, Jiuzhou and Liang, Xiao and Zheng, Minghui},
   year={2026},
-  note={Under review}
+  note={Under review},
+  abstract={A staged agentic robotic disassembly system using a fixed-weight frontier model (GPT-6.2 Astra) directly on a real UR5e without simulation, depth, camera calibration, or force sensing. Through audited online/offline recursive self-improvement on one source board, the model builds a frozen library of spatial notes and executable routines (CALIPER) paired with single-demonstration code-based skills, reaching millimeter-level start poses in 100% of source-board trials and 63.5% across four unseen motherboards (vs. <=18% baselines) with 80% less time and 72% fewer tokens than direct control.}
 }
 
 @unpublished{zhang2026dreampipe,
@@ -50,21 +51,6 @@
   note={Under review}
 }
 
-@article{liu2026eol3d,
-  homepage={true},
-  abbr={arXiv},
-  bibtex_show={true},
-  title={EoL3D: A Dataset and Benchmark for End-of-Life Desktop Disassembly},
-  author={Liu, Chang and Zhao, Haiyang and Song, Jiurun and Balasubramaniam, Badrinath and Li, Jiachen and Fan, Zhiwen and Behdad, Sara and She, Yu and Li, Beiwen and Liang, Xiao and Zheng, Minghui},
-  journal={arXiv preprint arXiv:2611.41449},
-  year={2026},
-  arxiv={2611.41449},
-  website={https://eol3d.github.io/},
-  dataset={https://huggingface.co/datasets/ChangChrisLiu/EoL3D-Desktop-Disassembly},
-  code={https://github.com/EoL3D/EoL3D},
-  selected={true}
-}
-
 @inproceedings{liu2026pacer,
   homepage={true},
   abbr={CoRL},
@@ -78,11 +64,27 @@
   arxiv={2610.19248},
   website={https://pacer-corl.github.io/},
   code={https://github.com/ChangChrisLiu/PACER},
-  abstract={PACER learns from robot rollouts, human corrections, and clean demonstrations through native supervised fine-tuning. It uses task progress, trace source, and execution outcome to weight valid action chunks in the native supervised action loss, then selects a policy through held-out validation. On a held-out UR5e benchmark covering five motherboard component classes, PACER achieves 87/100 successful approach-and-handoff trials, compared with 54/100 for vanilla post-SFT.}
+  abstract={PACER learns from robot rollouts, human corrections, and clean demonstrations through native supervised fine-tuning. It uses task progress, trace source, and execution outcome to weight valid action chunks in the native supervised action loss, then selects a policy through held-out validation. On a held-out UR5e benchmark covering five motherboard component classes, PACER achieves 87/100 successful approach-and-handoff trials, compared with 54/100 for standard post-SFT.}
+}
+
+@article{liu2026eol3d,
+  homepage={true},
+  abbr={arXiv},
+  bibtex_show={true},
+  title={EoL3D: A Dataset and Benchmark for End-of-Life Desktop Disassembly},
+  author={Liu, Chang and Zhao, Haiyang and Song, Jiurun and Balasubramaniam, Badrinath and Li, Jiachen and Fan, Zhiwen and Behdad, Sara and She, Yu and Li, Beiwen and Liang, Xiao and Zheng, Minghui},
+  journal={arXiv preprint arXiv:2611.41449},
+  year={2026},
+  note={Under review},
+  arxiv={2611.41449},
+  website={https://eol3d.github.io/},
+  dataset={https://huggingface.co/datasets/ChangChrisLiu/EoL3D-Desktop-Disassembly},
+  code={https://github.com/EoL3D/EoL3D},
+  selected={true},
+  abstract={A multi-view dataset and benchmark for end-of-life desktop disassembly capturing 66 desktops from four camera views across 2,748 disassembly steps, tracking component visibility and accessibility alongside perception/planning benchmarks and 1,808 real-robot demonstrations.}
 }
 
 @article{liu2027llm,
-  homepage={true},
   abbr={RCIM},
   bibtex_show={true},
   title={Transforming Remanufacturing Automation with Large Language Models: A Forward-Looking Analysis with Case Studies},
@@ -106,11 +108,12 @@
   author={Liu, Chang and Tian, Sibo and Liang, Xiao and Zheng, Minghui},
   journal={arXiv preprint arXiv:2603.11080},
   year={2026},
+  note={Revised manuscript under review},
   html={https://arxiv.org/abs/2603.11080},
   arxiv={2603.11080},
   website={https://self-vla.github.io/},
   selected={true},
-  abstract={An agentic VLA framework combining learned approach and recovery policies with explicit disassembly skills for contact-rich manipulation.}
+  abstract={An agentic framework combining role-based VLA modules (VLA-Planner for approach and VLA-Corrector for grasp-failure recovery) with programmed contact-rich disassembly and placement skills coordinated via a temporal stop-token handoff mechanism. Across seven real-world component disassembly tasks (350 trials per method), SELF-VLA improves full-task success by an average of 57.9 percentage points over end-to-end policies (76.0% vs. 23.7% on π0.5; 63.4% vs. 0.0% on OpenVLA-OFT).}
 }
 
 @article{liu2026raise,
@@ -133,7 +136,6 @@
 }
 
 @article{zhang2026segmentation,
-  homepage={true},
   abbr={JMSE},
   bibtex_show={true},
   title={Evaluating Large and Lightweight Vision Models for Irregular Component Segmentation in E-Waste Disassembly},
@@ -150,13 +152,13 @@
 }
 
 @article{tian2026neurraft,
-  homepage={true},
   abbr={arXiv},
   bibtex_show={true},
   title={NeurRAFT: Robot Motion Planning via Anchor-Level Flow Matching with Clearance-Aware Preference Tuning},
   author={Tian, Sibo and Liu, Chang and Zheng, Minghui and Liang, Xiao},
   journal={arXiv preprint arXiv:2608.24026},
   year={2026},
+  note={Under review},
   html={https://arxiv.org/abs/2608.24026},
   arxiv={2608.24026},
   abstract={A generative motion planner that flow-matches compact anchor waypoints instead of dense trajectories, then applies direct preference optimization to favor larger obstacle clearance. Transfers zero-shot to a Franka robot under noisy, partially occluded depth.}
@@ -177,7 +179,6 @@
 }
 
 @inproceedings{liu2026msec,
-  homepage={true},
   abbr={MSEC},
   bibtex_show={true},
   title={Vision-Language-Action Models for Selective Robotic Disassembly: A Case Study on Critical Component Extraction from Desktops},

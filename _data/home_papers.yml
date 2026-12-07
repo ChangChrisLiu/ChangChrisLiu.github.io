@@ -1,12 +1,12 @@
 liu2026eol3d:
   image: /assets/img/research/eol3d-overview.png
   alt: Four camera views of desktop disassembly alongside component masks, 3D reconstructions, and robot demonstrations
-  summary: EoL3D tracks individual components through 2,748 disassembly steps across 66 desktops, recording what each step reveals and which parts can be removed next.
+  summary: Multi-view desktop disassembly dataset and benchmark spanning 66 desktops, 2,748 disassembly steps, perception/planning benchmarks, and 1,808 robot demonstrations.
 
 liu2026pacer:
   image: /assets/img/research/pacer-overview.png
   alt: PACER overview showing robot rollout traces, human corrections, and process-aware policy learning
-  summary: Learning VLA policies from robot rollouts, human corrections, and demonstrations, with action chunks weighted by task progress and execution outcomes.
+  summary: Process-aware VLA post-training via native SFT on robot rollouts, human corrections, and demonstrations — achieving 87/100 vs. 54/100 real-robot approach-and-handoff trials on held-out configurations.
 
 liu2027llm:
   image: /assets/img/research/llm-remanufacturing.png
@@ -15,13 +15,13 @@ liu2027llm:
 
 liu2026selfvla:
   image: /assets/img/publication_preview/selfvla.png
-  alt: SELF-VLA framework with a planner, disassembly skill library, and corrector
-  summary: Combining learned approach and recovery policies with an explicit library of manipulation skills for contact-rich disassembly.
+  alt: SELF-VLA framework with a VLA planner, disassembly skill library, failure detection, and VLA corrector
+  summary: Role-based VLA-Planner and VLA-Corrector coordinated with programmed disassembly skills via stop-token handoffs, improving full-task success by +57.9 pp on average across 7 tasks (76.0% vs. 23.7% on π0.5; 63.4% vs. 0.0% on OpenVLA-OFT).
 
 liu2026raise:
   image: /assets/img/research/raise.png
   alt: RAISE system integrating adaptive cutting, robotic sorting, and battery removal
-  summary: A system for end-of-life phone disassembly. I developed the UR5e sorting station, from perception and calibration to integration with Idaho National Laboratory.
+  summary: Complete end-of-life phone disassembly system (>120 phones/hour) with Idaho National Laboratory; I built the UR5e sorting station (98.9% perception accuracy at IoU 0.7) from calibration to integration.
 
 zhang2026segmentation:
   image: /assets/img/research/component-segmentation.png

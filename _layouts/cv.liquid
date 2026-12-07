@@ -6,24 +6,41 @@ layout: default
     <header class="post-header">
       <h1 class="post-title">
         {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            aria-label="Download CV as PDF"
-          >
-            <i class="fa-solid fa-file-pdf"></i>
-          </a>
-        {% endif %}
       </h1>
       {% if page.description %}
         <p class="post-description">{{ page.description }}</p>
+      {% endif %}
+      {% if page.cv_pdf or page.resume_pdf %}
+        <div class="container-links" aria-label="Downloadable PDF versions">
+          {% if page.resume_pdf %}
+            <div class="container-link-button">
+              <a
+                href="{{ page.resume_pdf | prepend: 'assets/pdf/' | relative_url }}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btncv"
+              >
+                <i class="fa-solid fa-file-lines" aria-hidden="true"></i> 1-Page Resume (PDF)
+              </a>
+            </div>
+          {% endif %}
+          {% if page.cv_pdf %}
+            <div class="container-link-button">
+              <a
+                {% if page.cv_pdf contains '://' %}
+                  href="{{ page.cv_pdf }}"
+                {% else %}
+                  href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
+                {% endif %}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btncv"
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Full Academic CV (PDF)
+              </a>
+            </div>
+          {% endif %}
+        </div>
       {% endif %}
     </header>
 
@@ -58,24 +75,41 @@ layout: default
     <header class="post-header">
       <h1 class="post-title">
         {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            {% if page.cv_pdf contains '://' %}
-              href="{{ page.cv_pdf }}"
-            {% else %}
-              href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
-            {% endif %}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            aria-label="Download CV as PDF"
-          >
-            <i class="fa-solid fa-file-pdf"></i>
-          </a>
-        {% endif %}
       </h1>
       {% if page.description %}
         <p class="post-description">{{ page.description }}</p>
+      {% endif %}
+      {% if page.cv_pdf or page.resume_pdf %}
+        <div class="container-links" aria-label="Downloadable PDF versions">
+          {% if page.resume_pdf %}
+            <div class="container-link-button">
+              <a
+                href="{{ page.resume_pdf | prepend: 'assets/pdf/' | relative_url }}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btncv"
+              >
+                <i class="fa-solid fa-file-lines" aria-hidden="true"></i> 1-Page Resume (PDF)
+              </a>
+            </div>
+          {% endif %}
+          {% if page.cv_pdf %}
+            <div class="container-link-button">
+              <a
+                {% if page.cv_pdf contains '://' %}
+                  href="{{ page.cv_pdf }}"
+                {% else %}
+                  href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}"
+                {% endif %}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btncv"
+              >
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Full Academic CV (PDF)
+              </a>
+            </div>
+          {% endif %}
+        </div>
       {% endif %}
     </header>
 

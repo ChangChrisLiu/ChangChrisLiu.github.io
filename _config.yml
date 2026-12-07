@@ -9,10 +9,10 @@ last_name: Liu
 contact_note: >
   For research collaborations, contact changliu.chris@tamu.edu.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Chang (Chris) Liu — robot learning, vision-language-action models, and reliable manipulation at Texas A&M University.
+  Chang (Chris) Liu — agentic robotics, vision-language-action models, world-action models, and real2sim2real manipulation at Texas A&M University.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
-keywords: Robotics, Reinforcement Learning, Foundation Models, VLA, Computer Vision, Deep Learning # add your own keywords or leave empty
+keywords: Agentic Robotics, Robot Learning, VLA, World-Action Models, Real2Sim2Real, Robotic Manipulation, Foundation Models # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

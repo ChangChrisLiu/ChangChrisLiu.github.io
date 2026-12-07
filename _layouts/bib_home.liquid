@@ -38,13 +38,18 @@
       {%- endfor -%}
     </p>
     <p class="home-paper-venue">
-      {% if entry.abbr == 'arXiv' %}Preprint{% elsif entry.booktitle %}{{ entry.booktitle }}{% else %}{{ entry.journal }}{% endif %} ·
-      {{ entry.year }}
+      {% if entry.abbr == 'arXiv' %}
+        {% if entry.note %}{{ entry.note }}{% else %}Preprint{% endif %}
+      {% elsif entry.booktitle %}
+        {{ entry.booktitle }}
+      {% else %}
+        {{ entry.journal }}
+      {% endif %} · {{ entry.year }}
     </p>
     <p class="home-paper-summary">{{ paper.summary }}</p>
     <ul class="home-paper-links" aria-label="Resources for {{ entry.title | escape }}">
       <li><a href="{{ paper_url }}">Paper</a></li>
-      {% if entry.arxiv and entry.publisher %}
+      {% if entry.arxiv %}
         {% unless paper_url contains 'arxiv.org' %}
           <li><a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a></li>
         {% endunless %}
