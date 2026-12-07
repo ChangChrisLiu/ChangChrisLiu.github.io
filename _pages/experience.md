@@ -18,7 +18,7 @@ I work at the intersection of learning algorithms and physical systems. My backg
 ### Texas A&M University
 <p class="career-meta">Graduate Research Assistant · January 2024–present</p>
 
-In the Control and Robotics Lab, I study agentic robotics and robot learning for contact-rich manipulation with Dr. Minghui Zheng. My work includes PACER (CoRL 2026), STARS*, SELF-VLA, the EoL3D dataset and benchmark, the robotic sorting station in RAISE, and ongoing agentic real2sim2real pipelines (DreamPipe), alongside open-source teleoperation, data collection, and evaluation infrastructure.
+In the Control and Robotics Lab, I study agentic robotics and robot learning for contact-rich manipulation with Dr. Minghui Zheng. My work includes PACER (CoRL 2026), STARS\*, SELF-VLA, the EoL3D dataset and benchmark, the robotic sorting station in RAISE, and ongoing agentic real2sim2real pipelines (DreamPipe), alongside open-source teleoperation, data collection, and evaluation infrastructure.
 
 The common thread is making learning reliable on physical hardware: understanding how a policy fails, collecting informative feedback, connecting learned behaviors with structured skills, and bridging simulation with real-world deployment. I also mentor two master's students in robot learning, experiment design, and technical writing.
 

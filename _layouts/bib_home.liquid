@@ -44,7 +44,8 @@
         {{ entry.booktitle }}
       {% else %}
         {{ entry.journal }}
-      {% endif %} · {{ entry.year }}
+      {% endif %}
+      · {{ entry.year }}
     </p>
     <p class="home-paper-summary">{{ paper.summary }}</p>
     <ul class="home-paper-links" aria-label="Resources for {{ entry.title | escape }}">
