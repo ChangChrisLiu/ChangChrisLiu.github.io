@@ -1,7 +1,9 @@
 ---
 ---
 {% assign kind = 'journal' %}
-{% if entry.abbr == 'arXiv' %}
+{% if entry.note == 'Under review' %}
+  {% assign kind = 'under-review' %}
+{% elsif entry.abbr == 'arXiv' %}
   {% assign kind = 'preprint' %}
 {% elsif entry.type == 'inproceedings' or entry.type == 'incollection' or entry.journal == 'IFAC-PapersOnLine' %}
   {% assign kind = 'conference' %}
@@ -15,17 +17,18 @@
   id="{{ entry.key }}"
   class="paper-record"
   data-publication-type="{{ kind }}"
-  data-search="{{ entry.year }} {{ entry.abbr }} {{ entry.key }} {{ entry.title | escape }} {{ venue | escape }} {{ entry.abstract | escape }} {% for author in entry.author_array %}{{ author.first | escape }} {{ author.last | escape }} {% endfor %}"
+  data-search="{{ entry.year }} {{ entry.abbr }} {{ entry.key }} {{ entry.title | escape }} {{ venue | escape }} {{ entry.note | escape }} {{ entry.abstract | escape }} {% for author in entry.author_array %}{{ author.first | escape }} {{ author.last | escape }} {% endfor %}"
 >
   <div class="paper-description">
     <h3>
-      {% if paper_url != blank -%}
+      {% if paper_url and paper_url != empty -%}
         <a href="{{ paper_url }}">{{ entry.title }}</a>
       {%- else -%}
         {{- entry.title -}}
       {%- endif %}
     </h3>
     {% assign limit = site.max_author_limit | default: entry.author_array.size %}
+    {% if kind == 'under-review' %}{% assign limit = entry.author_array.size %}{% endif %}
     {% capture authors %}
       {%- for author in entry.author_array limit: limit -%}
         {%- unless forloop.first -%}, {% endunless -%}
@@ -61,7 +64,10 @@
     <p class="paper-venue">
       {% if kind == 'preprint' %}arXiv preprint{% else %}{{ venue }}{% endif -%}
       {%- if entry.additional_info %} · {{ entry.additional_info }}{% endif -%}
-      {%- if entry.note %} · {{ entry.note }}{% endif %}
+      {%- if entry.note -%}
+        {%- if venue or entry.additional_info %} · {% endif -%}
+        {{- entry.note -}}
+      {%- endif %}
     </p>
   </div>
   {% if visual.image and site.enable_publication_thumbnails %}
@@ -75,7 +81,7 @@
     </div>
   {% endif %}
   <div class="paper-actions">
-    {% if paper_url != blank -%}
+    {% if paper_url and paper_url != empty -%}
       <a href="{{ paper_url }}">Paper <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
     {%- endif %}
     {% if entry.arxiv and paper_url != arxiv_url -%}
