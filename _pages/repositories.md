@@ -12,6 +12,6 @@ nav: false
 
 ## Robot data collection
 
-[A GELLO-based teleoperation platform](https://github.com/ChangChrisLiu/DataCollection) for UR5e control, camera capture, and dataset recording and export.
+[A dual-joystick teleoperation platform](https://github.com/ChangChrisLiu/DataCollection) for UR5e control, camera capture, and dataset recording and export.
 
 [More on GitHub](https://github.com/ChangChrisLiu).

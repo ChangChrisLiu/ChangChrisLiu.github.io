@@ -28,7 +28,7 @@ The common thread is making learning reliable on physical hardware: understandin
 ### HeyGears
 <p class="career-meta">Senior Field Application Engineer · April 2021–November 2023</p>
 
-I led East Coast field application engineering for industrial 3D printing across more than 70 clients and 300 printers. My responsibilities included on-site hardware and software troubleshooting across customer facilities, directing new-product testing cycles, customer training, and bringing field requirements back to R&D.
+I led the East Coast Field Application Engineering team for industrial 3D printing across more than 70 clients and 300 printers in production. My responsibilities included on-site hardware and software troubleshooting across customer facilities, partnering with R&D on new-product validation cycles, customer training, and translating field failure analysis into hardware and software improvements.
 
 This experience gave me a close view of what users need from automation: dependable operation, understandable failure modes, and solutions that fit an existing workflow. Those priorities carried with me when I returned to research.
 

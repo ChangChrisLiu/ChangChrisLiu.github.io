@@ -72,11 +72,11 @@
             - "Developed PACER (CoRL 2026): process-aware VLA post-training via native SFT on robot rollouts, human corrections, and clean demonstrations; achieved 87/100 vs. 54/100 approach-and-handoff successes over standard post-SFT on a held-out UR5e benchmark across five component classes"
             - "Developed STARS* (under review): staged agentic disassembly using RGB-only frontier-model control (GPT-6.2 Astra), audited online/offline recursive self-improvement (CALIPER), and single-demonstration code-based skills; reached millimeter-level start poses in 100% of source-board trials (50/50) and 63.5% across four unseen motherboards (127/200) vs. <=18% baselines, with 80% less time and 72% fewer tokens than direct control"
             - "Developed SELF-VLA (revised manuscript under review): role-based VLA-Planner and VLA-Corrector coordinated with programmed disassembly/placement skills via stop-token handoffs; improved full-task success by +57.9 pp on average across seven tasks (76.0% vs. 23.7% on π0.5; 63.4% vs. 0.0% on OpenVLA-OFT)"
-            - "Developing agentic real2sim2real pipelines (co-authored DreamPipe, under review) for confined-space manipulation and simulation-to-real policy transfer"
-        - title: Robot Learning Software & Datasets
+            - "Developing an agentic real2sim2real pipeline that reconstructs 3D scenes from video demonstrations in Isaac Sim / MuJoCo, scales synthetic data via trajectory generation and automated rollout sampling, and transfers policies sim-to-real for rapid unseen-scene adaptation (also co-authored DreamPipe, under review)"
+        - title: VLA Post-Training Infrastructure, Hardware Systems & Datasets
           contents:
-            - "Built and open-sourced a GELLO-based UR5e teleoperation and data collection platform with ZMQ robot control, dual-camera capture, phase-labeled recording, and dataset export for OpenVLA, OpenVLA-OFT, and openpi"
-            - "Developed dataset annotation software and a separate dual-joystick teleoperation system"
+            - "Built end-to-end large-model VLA post-training and closed-loop UR5e deployment pipelines across openpi (π0.5), OpenVLA, and OpenVLA-OFT (correction curation, LoRA fine-tuning, policy selection)"
+            - "Built and open-sourced a dual-joystick UR5e teleoperation and inference platform with ZMQ robot control, dual-camera capture, and phase-labeled recording, alongside dataset annotation software and a separate GELLO teleoperation system"
             - "Led EoL3D (under review), releasing a team desktop disassembly dataset and benchmark spanning 66 desktops from four views across 2,748 disassembly steps, perception and planning benchmarks, and 1,808 robot demonstrations"
         - title: RAISE - Robotic Disassembly & Sorting System
           contents:
@@ -97,8 +97,8 @@
       institution: HeyGears Inc., Irvine, CA
       year: Apr. 2021 - Nov. 2023
       description:
-        - "Led East Coast field application engineering across 70+ clients and 300+ industrial 3D printers, resolving on-site hardware and software issues"
-        - "Directed new-product testing cycles and authored test reports bridging field requirements back to R&D"
+        - "Led the East Coast Field Application Engineering team supporting 70+ clients and 300+ industrial 3D printers in production"
+        - "Partnered with R&D on new-product validation cycles, translating field failure analysis into hardware and software improvements"
     - title: Mechanical Engineering Intern
       institution: Logitech International S.A., Suzhou, China
       year: May 2019 - Aug. 2019
@@ -121,12 +121,12 @@
 - title: Technical Skills
   type: nested_list
   contents:
-    - title: Programming & Tools
+    - title: Robot Learning & Perception
       items:
-        - Python, MATLAB/Simulink, SQL; PyTorch, TensorFlow, JAX, CUDA, Git, Docker, Linux, ZMQ
-    - title: Robotics & Hardware
+        - VLA Post-Training (openpi/π0.5, OpenVLA, OpenVLA-OFT), Agentic Manipulation, Real2Sim2Real, Imitation Learning, Human Corrections, Reinforcement Learning (SAC), VLMs, YOLOv8, SAM2
+    - title: Software & Tools
       items:
-        - ROS2, MoveIt, Isaac Sim, UR5e, Teleoperation (GELLO, HOSAS), Hand-Eye Calibration, RealSense, OAK-D, Vicon, Raspberry Pi, SolidWorks
-    - title: Policy Learning & Perception
+        - Python, PyTorch, MATLAB/Simulink, Git, Docker, Linux, ZMQ
+    - title: Robotics & Simulation
       items:
-        - Agentic Robotics, Real2Sim2Real, VLA Post-Training (OpenVLA, OpenVLA-OFT, openpi), Vision-Language Models, YOLOv8, SAM2
+        - ROS2, UR5e, Isaac Sim, MuJoCo, Teleoperation (Dual-Joystick, GELLO), Hand-Eye Calibration, RealSense, OAK-D, Vicon, Raspberry Pi, SolidWorks
