@@ -49,7 +49,7 @@
         - 'Z. Chen, <b>C. Liu</b>, H. Su, X. Liang, M. Zheng. "A Hybrid Disturbance Observer for Delivery Drone''s Oscillation Suppression." <i>Mechatronics</i> 88 (2022), 102907.'
     - title: Preprints & Manuscripts Under Review
       items:
-        - '<b>C. Liu</b>, S. Tian, J. Lei, X. Liang, M. Zheng. "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model." <i>Under review</i>, 2026.'
+        - '<b>C. Liu</b>, S. Tian, J. Lei, X. Liang, M. Zheng. "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model." <i>arXiv:2612.40330</i> (2026). Under review.'
         - 'S. Tian, <b>C. Liu</b>, M. Zheng, X. Liang. "Look Twice Before You Move: Neural Motion Planning with Path-Adaptive Local Point Clouds." <i>Under review</i>, 2026.'
         - 'J. Lei, <b>C. Liu</b>, D. Soleymanzadeh, Y. Wang, Z. Zhang, X. Liang, Y. She, M. Zheng. "CostSmith: VLM-based Control Adapting in Physically Demanding Manipulation Through Trial, Error, and Experience." <i>Under review</i>, 2026.'
         - 'B. Zhang, D. Soleymanzadeh, <b>C. Liu</b>, X. Liang, M. Zheng. "DreamPipe: Scaling Agentic Real2Sim2Real Learning with Customized Grippers for Confined-Space Manipulation." <i>Under review</i>, 2026.'
@@ -70,7 +70,7 @@
         - title: Agentic Robotics & Robot Learning for Contact-Rich Disassembly
           contents:
             - "Developed PACER (CoRL 2026): process-aware VLA post-training via native SFT on robot rollouts, human corrections, and clean demonstrations; achieved 87/100 vs. 54/100 approach-and-handoff successes over standard post-SFT on a held-out UR5e benchmark across five component classes"
-            - "Developed STARS* (under review): staged agentic disassembly using RGB-only frontier-model control (GPT-6.2 Astra), audited online/offline recursive self-improvement (CALIPER), and single-demonstration code-based skills; reached millimeter-level start poses in 100% of source-board trials (50/50) and 63.5% across four unseen motherboards (127/200) vs. <=18% baselines, with 80% less time and 72% fewer tokens than direct control"
+            - "Developed STARS* (under review): staged agentic disassembly using RGB-only frontier-model control (GPT-6.2 Astra), audited online/offline recursive self-improvement (CALIPER), and single-demonstration code-based skills; reached millimeter-level start poses in 100% of source-board approaches (51/51) and 64.6% across five unseen motherboards (181/280) vs. <=18% baselines, with 94% less time and 50% fewer tokens per successful task than direct control"
             - "Developed SELF-VLA (revised manuscript under review): role-based VLA-Planner and VLA-Corrector coordinated with programmed disassembly/placement skills via stop-token handoffs; improved full-task success by +57.9 pp on average across seven tasks (76.0% vs. 23.7% on π0.5; 63.4% vs. 0.0% on OpenVLA-OFT)"
             - "Developing an agentic real2sim2real pipeline that reconstructs 3D scenes from video demonstrations in Isaac Sim / MuJoCo, scales synthetic data via trajectory generation and automated rollout sampling, and transfers policies sim-to-real for rapid unseen-scene adaptation (also co-authored DreamPipe, under review)"
         - title: VLA Post-Training Infrastructure, Hardware Systems & Datasets

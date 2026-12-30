@@ -15,14 +15,6 @@
   note={Under review}
 }
 
-@unpublished{liu2026stars,
-  title={STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model},
-  author={Liu, Chang and Tian, Sibo and Lei, Jiuzhou and Liang, Xiao and Zheng, Minghui},
-  year={2026},
-  note={Under review},
-  abstract={A staged agentic robotic disassembly system using a fixed-weight frontier model (GPT-6.2 Astra) directly on a real UR5e without simulation, depth, camera calibration, or force sensing. Through audited online/offline recursive self-improvement on one source board, the model builds a frozen library of spatial notes and executable routines (CALIPER) paired with single-demonstration code-based skills, reaching millimeter-level start poses in 100% of source-board trials and 63.5% across four unseen motherboards (vs. <=18% baselines) with 80% less time and 72% fewer tokens than direct control.}
-}
-
 @unpublished{zhang2026dreampipe,
   title={DreamPipe: Scaling Agentic Real2Sim2Real Learning with Customized Grippers for Confined-Space Manipulation},
   author={Zhang, Bihao and Soleymanzadeh, Davood and Liu, Chang and Liang, Xiao and Zheng, Minghui},
@@ -65,6 +57,22 @@
   website={https://pacer-corl.github.io/},
   code={https://github.com/ChangChrisLiu/PACER},
   abstract={PACER learns from robot rollouts, human corrections, and clean demonstrations through native supervised fine-tuning. It uses task progress, trace source, and execution outcome to weight valid action chunks in the native supervised action loss, then selects a policy through held-out validation. On a held-out UR5e benchmark covering five motherboard component classes, PACER achieves 87/100 successful approach-and-handoff trials, compared with 54/100 for standard post-SFT.}
+}
+
+@article{liu2026stars,
+  homepage={true},
+  abbr={arXiv},
+  bibtex_show={true},
+  title={STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model},
+  author={Liu, Chang and Tian, Sibo and Lei, Jiuzhou and Liang, Xiao and Zheng, Minghui},
+  journal={arXiv preprint arXiv:2612.40330},
+  year={2026},
+  note={Under review},
+  arxiv={2612.40330},
+  website={https://stars-disassembly.github.io/},
+  code={https://github.com/STARS-Disassembly/STARS},
+  selected={true},
+  abstract={STARS* is a staged agentic system that brings recursive self-improvement directly to precise industrial manipulation — motherboard disassembly on a real UR5e robot — without simulation, depth, camera calibration, or force sensing. Practicing on one source board, GPT-6.2 Astra progressively writes and recursively revises CALIPER, a library of spatial notes and executable routines audited by Claude Fable 5.2, paired with single-demonstration code-based skills. STARS* reaches millimeter-level start poses in 100% of approaches on the source board (51/51) and 64.6% across five unseen boards (181/280), while spending 94% less time and 50% fewer tokens per successful task than direct control by the same model.}
 }
 
 @article{liu2026eol3d,

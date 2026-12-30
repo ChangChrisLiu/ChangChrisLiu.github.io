@@ -15,6 +15,23 @@
     - label: Code
       url: https://github.com/ChangChrisLiu/PACER
 
+- id: stars
+  name: STARS*
+  title: Staged agentic disassembly with a self-improving frontier model
+  venue: Under review · 2026
+  image: /assets/img/research/stars-overview.png
+  image_alt: Overview of STARS* connecting a UR5e disassembly cell with a staged frontier-model agentic loop and the self-improved CALIPER library
+  description: >-
+    STARS* brings recursive self-improvement directly to real-robot motherboard disassembly without simulation, depth, camera calibration, or force sensing. Practicing on one source board, GPT-6.2 Astra writes and revises CALIPER — a library of spatial notes and executable routines audited by Claude Fable 5.2 — and pairs three-decision RGB approaches with single-demonstration code-based skills.
+  result: 100% approach success on the source board (51/51) and 64.6% across five unseen boards (181/280; up to 75.0% on Board E with further offline updates), spending 94% less time and 50% fewer tokens per successful task than direct control.
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2612.40330
+    - label: Project & videos
+      url: https://stars-disassembly.github.io/
+    - label: Code
+      url: https://github.com/STARS-Disassembly/STARS
+
 - id: eol3d
   name: EoL3D
   title: Tracking components through desktop disassembly

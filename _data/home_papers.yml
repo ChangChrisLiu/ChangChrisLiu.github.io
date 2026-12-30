@@ -8,6 +8,11 @@ liu2026pacer:
   alt: PACER overview showing robot rollout traces, human corrections, and process-aware policy learning
   summary: Process-aware VLA post-training via native SFT on robot rollouts, human corrections, and demonstrations — achieving 87/100 vs. 54/100 real-robot approach-and-handoff trials on held-out configurations.
 
+liu2026stars:
+  image: /assets/img/research/stars-overview.png
+  alt: STARS* overview showing RGB-only real-robot disassembly, staged agentic control, and the audited self-improving CALIPER library
+  summary: Staged agentic disassembly on a real UR5e via audited recursive self-improvement (CALIPER) and single-demo code skills — reaching millimeter-level start poses in 100% of source-board (51/51) and 64.6% of unseen-board approaches (181/280) with 94% less time and 50% fewer tokens than direct control.
+
 liu2027llm:
   image: /assets/img/research/llm-remanufacturing.png
   alt: ReManGPT architecture connecting language models with remanufacturing knowledge and tools
