@@ -55,6 +55,9 @@ ninja.data = [{
           section: "News",},{id: "news-pacer-is-now-on-arxiv-with-a-project-page-and-code-it-learns-from-robot-experience-and-human-corrections-through-native-supervised-fine-tuning",
           title: 'PACER is now on arXiv, with a project page and code. It learns...',
           description: "",
+          section: "News",},{id: "news-stars-is-now-on-arxiv-with-an-interactive-project-page-and-code-it-brings-audited-recursive-self-improvement-directly-to-real-robot-motherboard-disassembly",
+          title: 'STARS* is now on arXiv, with an interactive project page and code. It...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
