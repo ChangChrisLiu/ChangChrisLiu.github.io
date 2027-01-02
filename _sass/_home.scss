@@ -58,10 +58,18 @@
   }
   .personal-links a {
     font-weight: 500;
+    transition:
+      color 160ms ease,
+      transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .personal-links a:hover,
+  .personal-links a:focus-visible {
+    transform: translateY(-1px);
   }
   .personal-links a i {
     font-size: 0.9em;
     opacity: 0.85;
+    transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
   }
   .personal-bio .personal-availability {
     font-size: 14px;
@@ -105,6 +113,16 @@
   }
   .home-paper-image {
     display: block;
+    overflow: hidden;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    transition:
+      border-color 200ms ease,
+      box-shadow 220ms ease;
+  }
+  .home-paper:hover .home-paper-image {
+    border-color: var(--global-divider-color);
+    box-shadow: 0 4px 14px rgba(23, 103, 106, 0.08);
   }
   .home-paper-image img {
     display: block;
@@ -112,12 +130,19 @@
     height: 150px;
     object-fit: contain;
     background: #fff;
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .home-paper:hover .home-paper-image img {
+    transform: scale(1.022);
   }
   .home-page .home-paper h3 {
     font-size: 17px;
     line-height: 1.35;
     margin: 0 0 5px;
     letter-spacing: 0;
+  }
+  .home-page .home-paper h3 a {
+    transition: color 160ms ease;
   }
   .home-paper-authors,
   .home-paper-venue {
@@ -154,11 +179,18 @@
     font-weight: 500;
     line-height: 1.4;
     text-decoration: none;
+    transition:
+      color 170ms ease,
+      background-color 170ms ease,
+      transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 180ms ease;
   }
   .home-paper-links a:hover,
   .home-paper-links a:focus-visible {
     color: var(--global-bg-color);
     background: var(--global-theme-color);
+    transform: translateY(-1.5px);
+    box-shadow: 0 3px 8px rgba(23, 103, 106, 0.16);
   }
   footer.sticky-bottom {
     margin-top: 32px !important;

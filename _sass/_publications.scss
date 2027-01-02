@@ -92,8 +92,12 @@
     background: #eff5df;
     font-weight: 600;
     text-decoration: none;
+    transition:
+      background-color 180ms ease,
+      transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
     &:hover {
       background: #fff;
+      transform: translateY(-1px);
     }
   }
   a:focus-visible {
@@ -115,7 +119,7 @@
   background-image: linear-gradient(#405f4910 1px, transparent 1px), linear-gradient(90deg, #405f4910 1px, transparent 1px);
   background-size: 24px 24px;
   img {
-    display: none;
+    display: block;
     position: absolute;
     top: 0;
     left: 0;
@@ -124,9 +128,31 @@
     object-fit: contain;
     padding: 9px;
     mix-blend-mode: darken;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.982);
+    pointer-events: none;
+    transition:
+      opacity 280ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0s linear 280ms;
+  }
+  .plate-pill-indicator {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    border-radius: 3px;
+    background: var(--plate-ink);
+    pointer-events: none;
+    transition:
+      transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      width 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      height 260ms cubic-bezier(0.22, 1, 0.36, 1);
   }
   label {
     position: relative;
+    z-index: 1;
     color: var(--plate-ink);
     border-radius: 3px;
     padding: 6px 11px;
@@ -135,6 +161,9 @@
     line-height: 1.4;
     font-weight: 500;
     cursor: pointer;
+    transition:
+      color 180ms ease,
+      background-color 180ms ease;
     &:hover {
       background: #dae3da;
     }
@@ -143,8 +172,24 @@
     background: var(--plate-ink);
     color: white;
   }
+  &.has-sliding-pill {
+    label:hover {
+      background: rgba(36, 58, 56, 0.08);
+    }
+    input:checked + label {
+      background: transparent;
+      color: white;
+    }
+  }
   input:checked + label + img {
-    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+    pointer-events: auto;
+    transition:
+      opacity 280ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0s linear 0s;
   }
   input:focus-visible + label {
     outline: 2px solid var(--plate-ink);
@@ -176,6 +221,9 @@
   padding: 9px 12px;
   border-radius: 4px;
   color: var(--global-text-color-light);
+  transition:
+    color 160ms ease,
+    background-color 180ms ease;
   &:hover {
     color: var(--global-text-color);
     background: var(--personal-surface);
@@ -256,6 +304,7 @@
     text-wrap: pretty;
     a {
       color: var(--global-text-color);
+      transition: color 160ms ease;
     }
     a:hover {
       color: var(--global-theme-color);
@@ -301,7 +350,11 @@
     object-fit: contain;
     border-radius: 2px;
     background: #fff;
+    transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
   }
+}
+.paper-record:hover .paper-thumb img {
+  transform: scale(1.04);
 }
 .paper-actions {
   grid-column: 1;
